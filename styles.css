@@ -1,0 +1,208 @@
+/* ========================================
+   FONT FACE
+======================================== */
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/fonts/Inter-VariableFont_slnt,wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+/* ========================================
+   CSS VARIABLES
+======================================== */
+:root {
+  /* Fonts */
+  --font-family: "Inter", sans-serif;
+  /* Colors */
+  --green: hsl(75, 94%, 57%);
+  --white: hsl(0, 0%, 100%);
+  --grey-700: hsl(0, 0%, 20%);
+  --grey-800: hsl(0, 0%, 12%);
+  --grey-900: hsl(0, 0%, 8%);
+  /* Font Sizes */
+  --fs-body: 14px;
+  --fs-heading: 24px;
+  /* Font Weights */
+  --fw-regular: 400;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+  --spacing-2xl: 40px;
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  /* Component Dimensions */
+  --card-width: 384px;
+  --avatar-size: 88px;
+}
+
+/* ========================================
+   RESET
+======================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ========================================
+   BASE
+======================================== */
+html {
+  font-family: var(--font-family);
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  font-size: var(--fs-body);
+  color: var(--white);
+  background-color: var(--grey-900);
+}
+
+/* ========================================
+   MAIN CONTAINER
+======================================== */
+.container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--spacing-xl);
+}
+
+/* ========================================
+   SOCIAL PROFILE CARD
+======================================== */
+.social-profile-card {
+  width: 100%;
+  max-width: var(--card-width);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-xl);
+  padding: var(--spacing-2xl);
+  border-radius: var(--radius-md);
+  background-color: var(--grey-800);
+  /* Avatar */
+}
+.social-profile-card .avatar {
+  width: var(--avatar-size);
+  height: var(--avatar-size);
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 50%;
+}
+.social-profile-card {
+  /* Profile Details */
+}
+.social-profile-card .profile-details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  text-align: center;
+}
+.social-profile-card .profile-details .username {
+  font-size: var(--fs-heading);
+  font-weight: var(--fw-bold);
+  line-height: 1.2;
+}
+.social-profile-card .profile-details .location {
+  color: var(--green);
+  font-weight: var(--fw-semibold);
+  line-height: 1.5;
+}
+.social-profile-card {
+  /* Biography */
+}
+.social-profile-card .bio {
+  font-weight: var(--fw-regular);
+  line-height: 1.5;
+  text-align: center;
+}
+.social-profile-card {
+  /* Social Platforms */
+}
+.social-profile-card .social-platforms {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+.social-profile-card .social-platforms .social-links {
+  width: 100%;
+  display: block;
+  padding: 14px var(--spacing-md);
+  border-radius: var(--radius-sm);
+  background-color: var(--grey-700);
+  color: var(--white);
+  font-weight: var(--fw-semibold);
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.social-profile-card .social-platforms .social-links:hover {
+  color: var(--grey-900);
+  background-color: var(--green);
+}
+.social-profile-card .social-platforms .social-links:focus-visible {
+  color: var(--grey-900);
+  background-color: var(--green);
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+.social-profile-card .social-platforms .social-links:active {
+  transform: scale(0.98);
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+.attribution {
+  padding: var(--spacing-lg);
+  font-size: 11px;
+  text-align: center;
+  line-height: 1.5;
+  color: var(--white);
+}
+.attribution a {
+  color: var(--green);
+  text-decoration: none;
+}
+.attribution a:hover {
+  text-decoration: underline;
+}
+.attribution a:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+@media (max-width: 480px) {
+  .social-profile-card {
+    padding: var(--spacing-xl);
+  }
+}
+/* ========================================
+   REDUCED MOTION
+======================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}/*# sourceMappingURL=styles.css.map */
